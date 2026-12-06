@@ -1,118 +1,132 @@
+<a href="https://github.com/LeadOn">
+  <img src="./assets/banner.svg" width="100%" alt="LeadOn, Valentin Virot: architect by day, gamer by night" />
+</a>
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&width=750&height=110&lines=Hey%2C+I'm+Valentin+Virot+%F0%9F%91%8B;ServiceNow+Architect+%7C+Full-Stack+%7C+DevOps" alt="Typing SVG" />
+[![YouTube](https://img.shields.io/badge/YouTube-@valentin__vir-241D47?style=for-the-badge&logo=youtube&logoColor=F27BA0&labelColor=17122B)](https://www.youtube.com/@valentin_vir)
+[![Portfolio](https://img.shields.io/badge/Portfolio-valentinvirot.fr-241D47?style=for-the-badge&logo=firefoxbrowser&logoColor=FFC56B&labelColor=17122B)](https://www.valentinvirot.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-valentinvirot-241D47?style=for-the-badge&logo=linkedin&logoColor=B7A8E0&labelColor=17122B)](https://www.linkedin.com/in/valentinvirot)
 
+</div>
+
+## 🌙 Hey, I'm LeadOn
+
+By day I'm **Valentin Virot**, ServiceNow **Certified Technical Architect** and Innovation Lab Manager, building AI that lands in production. By night, headphones on and coffee in reach, I build the things I want to exist: stat trackers for my squad, a weightlifting database, a 3D-printer firmware, a Raspberry Pi dashboard.
+
+This is the personal side: side quests, experiments and open-source projects. Fork, star, open an issue, or come say hi on YouTube.
+
+> 🇫🇷 **En français.** Le jour, architecte ServiceNow certifié CTA et Innovation Lab Manager, je fais atterrir l'IA en production. La nuit, casque sur les oreilles et café à portée de main, je code ce qui me manque : des trackers de stats pour l'équipe, une base de données d'haltérophilie, un firmware d'imprimante 3D, un dashboard sur Raspberry Pi. Ici, c'est le côté perso : projets annexes, expérimentations et open source.
+
+## 🎮 Player card
+
+<table>
+  <tr>
+    <td><b>Class</b></td>
+    <td>ServiceNow Certified Technical Architect · full-stack developer who still codes</td>
+  </tr>
+  <tr>
+    <td><b>Guild</b></td>
+    <td>Yunit: Senior Consultant since 2024, Innovation Lab Manager since April 2024</td>
+  </tr>
+  <tr>
+    <td><b>Main quest</b></td>
+    <td>AI in the enterprise: ServiceNow Otto and the platform's AI, plus the best model and agent harness for each use case</td>
+  </tr>
+  <tr>
+    <td><b>Games</b></td>
+    <td>League of Legends · Valorant (with trackers I built for the squad)</td>
+  </tr>
+  <tr>
+    <td><b>Base</b></td>
+    <td>🇫🇷 France · 🎧 lo-fi on · ☕ always</td>
+  </tr>
+  <tr>
+    <td><b>XP</b></td>
+    <td>6+ years on ServiceNow · 6 certifications · 9 ServiceNow events · 4 talks</td>
+  </tr>
+</table>
+
+## 🏆 Achievements unlocked
+
+- 🥇 **Winner of the ServiceNow AI Hackathon 2026**, alongside Bouygues Telecom (July 2026)
+- 🎤 **Speaker at World Forum Paris 2026**: *From idea to ROI: a Telecom Cockpit built in 6h with Bouygues Telecom*
+- 🗣️ Field reports on stage: AI agents at **Now Summit AI Paris 2025**, GenAI for ReleaseOps at **World Forum Paris 2025**, voice AI agents for a service desk at **AI Summit Paris 2026**
+- 🧭 **Certified Technical Architect** (June 2025), the top ServiceNow certification
+- 🎟️ **Knowledge**, ServiceNow's annual conference: four years in a row, 2023 to 2026
+
+## 🗺️ Side quests
+
+| | Project | What it does | Built with |
+| :-: | --- | --- | --- |
+| 🎮 | [**GameOn!**](https://gameon.valentinvirot.fr) · [API](https://github.com/LeadOn/GameOn-API) · [Front](https://github.com/LeadOn/GameOn-Front) | Tracks players' performance across real-world and virtual games | .NET 10, Clean Architecture + CQRS |
+| 🌿 | [**JungleDiff**](https://github.com/LeadOn/Jungle-Diff) | League of Legends stats tracker for the squad | Nuxt 4, Tailwind v4, Keycloak |
+| 🎯 | [**PeekDiff**](https://github.com/LeadOn/PeekDiff) | The Valorant counterpart of JungleDiff, fed by the GameOn! API | Nuxt 4, Tailwind v4, Keycloak |
+| 🏋️ | [**Halterodata**](https://github.com/LeadOn/Halterodata) · [live](https://halterodata.valentinvirot.fr) | French weightlifting results: athletes, competitions, every snatch and clean & jerk | C#, Nuxt |
+| 🖼️ | [**e-Ink Dashboard**](https://github.com/LeadOn/e-Ink-Dashboard) | DIY dashboard on a Raspberry Pi and e-ink displays | Raspberry Pi, PowerShell |
+| 🖨️ | [**LeadOS**](https://github.com/LeadOn/LeadOS) | Open-source 3D-printer firmware, tuned for my printers | C++ |
+| 🛰️ | [**Portfolio**](https://github.com/LeadOn/Portfolio-Angular) · [live](https://www.valentinvirot.fr) | The professional side: my career drawn as a lunar survey sheet | Angular 22, Tailwind v4 |
+| 📚 | [**ServiceNow Wiki**](https://github.com/LeadOn/ServiceNow-Wiki) | Notes where I document as much ServiceNow knowledge as I can | Markdown |
+
+## 🎒 Inventory
+
+**ServiceNow certifications**
+
+![CTA](https://img.shields.io/badge/CTA-Certified_Technical_Architect-B7A8E0?style=flat-square&labelColor=17122B)
+![CIS-DF](https://img.shields.io/badge/CIS-CMDB_&_Data_Foundations-B7A8E0?style=flat-square&labelColor=17122B)
+![CIS-CSM](https://img.shields.io/badge/CIS-Customer_Service_Management-B7A8E0?style=flat-square&labelColor=17122B)
+![CIS-ITSM](https://img.shields.io/badge/CIS-IT_Service_Management-B7A8E0?style=flat-square&labelColor=17122B)
+![CAD](https://img.shields.io/badge/CAD-Certified_Application_Developer-B7A8E0?style=flat-square&labelColor=17122B)
+![CSA](https://img.shields.io/badge/CSA-Certified_System_Administrator-B7A8E0?style=flat-square&labelColor=17122B)
 <br/>
+![GenAI RampCamp](https://img.shields.io/badge/Accreditation-GenAI_RampCamp-FFC56B?style=flat-square&labelColor=17122B)
+![Partner Sales GenAI+](https://img.shields.io/badge/Accreditation-Partner_Sales_GenAI+-FFC56B?style=flat-square&labelColor=17122B)
+![Partner Sales ITSM](https://img.shields.io/badge/Accreditation-Partner_Sales_ITSM-FFC56B?style=flat-square&labelColor=17122B)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://valentinvirot.fr/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentinvirot)
+**Code**
 
-</div>
+[![Code](https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,java,cpp,html,css&theme=dark)](https://skillicons.dev)
 
----
+**Front-end**
 
-### 🇬🇧 About me
+[![Front-end](https://skillicons.dev/icons?i=vue,nuxtjs,angular,react,tailwind&theme=dark)](https://skillicons.dev)
 
-I'm a **ServiceNow Certified Technical Architect**, Senior Consultant, Full-Stack Developer & DevOps engineer, based in 🇫🇷 **France**.
+**DevOps, cloud and data**
 
-I've been passionate about technology since I was a kid — I get genuinely excited when building or learning something new.
+[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,azure,githubactions,terraform,linux,nodejs,postgres,mysql&theme=dark)](https://skillicons.dev)
 
-You'll find here various **PoC**, experiments, and **Open-Source** projects I've worked on. Feel free to explore, star, and reach out!
+**Hardware**
 
----
+[![Hardware](https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark)](https://skillicons.dev)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-17122B?style=for-the-badge&logo=homeassistant&logoColor=41BDF5)
+![Azure Sphere](https://img.shields.io/badge/Azure_Sphere-17122B?style=for-the-badge)
 
-### 🇫🇷 À propos
+**AI**
 
-Je suis **Certified Technical Architect ServiceNow**, Consultant Senior, développeur Full-Stack et DevOps, basé en 🇫🇷 **France**.
+![ServiceNow Otto](https://img.shields.io/badge/ServiceNow_Otto-17122B?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-17122B?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![OpenAI](https://img.shields.io/badge/OpenAI-17122B?style=for-the-badge)
+![Mistral](https://img.shields.io/badge/Mistral-17122B?style=for-the-badge&logo=mistralai&logoColor=FF7000)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-17122B?style=for-the-badge&logo=deepseek&logoColor=4D6BFE)
+![Grok](https://img.shields.io/badge/Grok-17122B?style=for-the-badge&logo=x&logoColor=white)
 
-Passionné de tech depuis tout gamin — je m'emballe dès que je crée ou apprends quelque chose de nouveau.
-
-Vous trouverez ici des **PoC**, expérimentations, et projets **Open-Source**. N'hésitez pas à explorer, mettre une étoile et me contacter !
-
----
-
-### 🛠️ Tech Stack
-
-#### ☁️ ServiceNow
-
-![CSA](https://img.shields.io/badge/CSA-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![CAD](https://img.shields.io/badge/CAD-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![CIS--ITSM](https://img.shields.io/badge/CIS--ITSM-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![CIS--CSM](https://img.shields.io/badge/CIS--CSM-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![CIS--DF--CMDB](https://img.shields.io/badge/CIS--DF--CMDB-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![CTA](https://img.shields.io/badge/CTA-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![AI Certifications](https://img.shields.io/badge/AI_Certifications-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-
-#### 🌐 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=00DC82)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-
-#### ⚙️ Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-#### 🐳 DevOps & Cloud
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-#### 🗄️ Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-#### 🤖 AI
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Mistral](https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge&logo=mistral&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white)
-![Now Assist](https://img.shields.io/badge/Now_Assist-62B346?style=for-the-badge&logo=servicenow&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
-
-#### 🔌 IoT
-
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![Azure Sphere](https://img.shields.io/badge/Azure_Sphere-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white)
-
----
-
-### 📊 GitHub Stats
+## 📊 Stats
 
 <div align="center">
-  <img src="https://img.shields.io/github/followers/LeadOn?style=for-the-badge&logo=github&color=6366F1&labelColor=1a1b27&label=Followers" />
-  <img src="https://img.shields.io/github/stars/LeadOn?style=for-the-badge&logo=github&color=6366F1&labelColor=1a1b27&label=Stars" />
-</div>
 
-<br/>
+![Followers](https://img.shields.io/github/followers/LeadOn?style=for-the-badge&logo=github&label=Followers&color=B7A8E0&labelColor=17122B)
+![Stars](https://img.shields.io/github/stars/LeadOn?style=for-the-badge&logo=github&label=Stars&color=FFC56B&labelColor=17122B)
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LeadOn&theme=tokyo-night&hide_border=true&area=true" />
+<img src="https://streak-stats.demolab.com/?user=LeadOn&background=17122B&border=17122B&ring=B7A8E0&fire=FFC56B&currStreakNum=F4EEFF&sideNums=F4EEFF&currStreakLabel=B7A8E0&sideLabels=A9AEE0&dates=8E84B8&stroke=3A2F6B&hide_border=true&border_radius=8" alt="LeadOn's GitHub contribution streak" />
+
 </div>
 
 ---
 
 <div align="center">
 
-_"The best way to predict the future is to invent it."_ — Alan Kay
+🎧 Looking for the architect rather than the player? The professional side lives on [**valentinvirot.fr**](https://www.valentinvirot.fr) and [**LinkedIn**](https://www.linkedin.com/in/valentinvirot).
 
-**Thanks for stopping by! Have fun exploring 👋**
+**GG, thanks for stopping by. Lead on. 🌙**
 
 </div>
